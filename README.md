@@ -1,4 +1,5 @@
-# House_Price
+# House_Price_pred
+
 
 A simple house price prediction app built with Streamlit, pandas, and scikit-learn.
 
